@@ -139,11 +139,12 @@ I’m especially interested in:
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Keval-7503&show_icons=true&theme=transparent&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Keval-7503&theme=default" alt="Keval Patel GitHub Profile Summary" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keval-7503&layout=compact&theme=transparent&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Keval-7503&theme=default" alt="Top Languages by Repo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Keval-7503&theme=default" alt="Top Languages by Commit" />
 </p>
 
 ---
