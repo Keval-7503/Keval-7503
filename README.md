@@ -139,11 +139,11 @@ I’m especially interested in:
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Keval-7503&show_icons=true&theme=default" alt="Keval Patel GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Keval-7503&show_icons=true&theme=transparent&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keval-7503&layout=compact&theme=default" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keval-7503&layout=compact&theme=transparent&hide_border=true" />
 </p>
 
 ---
